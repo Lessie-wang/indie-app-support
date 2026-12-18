@@ -1,0 +1,28 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  color: #201e19;
+  background: #f9f6ee;
+  line-height: 1.62;
+  font-size: 100%;
+}
+
+body { margin: 0; }
+a { color: #215a4b; text-underline-offset: 0.17em; }
+a:focus-visible { outline: 3px solid #215a4b; outline-offset: 4px; }
+header { border-bottom: 1px solid #ded5c3; background: #fffaf0; }
+nav, main { max-width: 43rem; margin: 0 auto; padding-inline: 1.25rem; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: .95rem; font-weight: 650; }
+main { padding-block: 2.3rem 4rem; }
+h1, h2 { line-height: 1.15; }
+h1 { font-family: Georgia, serif; font-size: clamp(2.4rem, 7vw, 3.7rem); margin-block: 0 .5em; }
+h2 { font-size: 1.2rem; margin-block: 0 .35em; }
+p { margin-block: .25em .6em; }
+.lede { font-size: 1.2rem; color: #555044; }
+.date { color: #555044; }
+section, .apps li { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid #ded5c3; }
+.apps { padding: 0; list-style: none; }
+.apps li > a:first-child { font-size: 1.2rem; font-weight: 700; }
+.button { display: inline-block; margin-top: .65rem; padding: .65em 1em; background: #215a4b; color: #fff; border-radius: .4rem; font-weight: 650; }
+.skip { position: absolute; top: -4rem; left: 1rem; }
+.skip:focus { top: 0; background: #fff; padding: .2em .5em; }
